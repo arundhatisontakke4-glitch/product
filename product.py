@@ -11,9 +11,4 @@ p5=int(input("Enter price of bluetooth:"))
 
 total=p1+p2+p3+p4+p5
 
-print("Shoes:",shoes,"Price:",p1)
-print("Clothes:", clothes, "Price:", p2)    
-print("Smartphone:", smartphone, "Price:", p3)
-print("Smartwatch:", smartwatch, "Price:", p4)
-print("Bluetooth:", bluetooth, "Price:", p5)
 print("Total purchase amount:", total)
